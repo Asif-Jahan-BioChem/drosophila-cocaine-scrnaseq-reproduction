@@ -1,0 +1,33 @@
+# Drosophila brain on cocaine at single-cell resolution: a reproduction
+
+Independent reproduction of Baker et al. (2021), Genome Research 31:1927-1937
+([doi:10.1101/gr.268037.120](https://doi.org/10.1101/gr.268037.120)),
+using Seurat on GEO dataset GSE152495 (8 libraries: sex x treatment x 2 replicates).
+
+Course project: BMP 03.
+
+## Status
+- [ ] 01 Load data and QC
+- [ ] 02 Normalisation, PCA, UMAP, clustering
+- [ ] 03 Markers and cluster annotation
+- [ ] 04 Differential expression
+- [ ] 05 Sexual dimorphism comparison
+- [ ] 06 Pathway enrichment
+
+## Paper vs. this reproduction
+| Metric | Paper | This repo |
+|---|---|---|
+| Cells after QC | 86,224 | TBD |
+| Clusters (res 0.8) | 36 | TBD |
+| DEGs, males | 691 | TBD |
+| DEGs, females | 322 | TBD |
+
+## Data
+Raw data is not stored here. Download GSE152495 from GEO and place each
+sample folder under `data/raw/`.
+
+## Author
+Asif Jahan ([@Asif-Jahan-BioChem](https://github.com/Asif-Jahan-BioChem))
+
+## License
+MIT, see [LICENSE](LICENSE).

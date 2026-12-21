@@ -1,0 +1,21 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*_cache/
+*_files/
+
+# Raw data (download separately, see README)
+data/*
+!data/.gitkeep
+
+# Large intermediate objects
+results/objects/*
+!results/objects/.gitkeep
+*.rds
+*.RData
+
+# Papers / misc
+*.pdf
+.DS_Store
