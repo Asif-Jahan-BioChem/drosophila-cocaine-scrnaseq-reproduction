@@ -19,6 +19,10 @@ install.packages(need(c("Seurat", "SeuratObject", "sctransform", "renv")))
 BiocManager::install(need(c("glmGamPoi", "MAST", "ReactomePA", "org.Dm.eg.db")),
                      update = FALSE, ask = FALSE)
 
+## Part C2: this Seurat setup needs ggplot2 3.5.2 (not 4.x)
+install.packages("ggplot2", repos = sprintf(
+  "https://packagemanager.posit.co/cran/__linux__/%s/2025-06-01", codename))
+
 ## Part D: check
 pkgs <- c("Seurat", "SeuratObject", "sctransform", "glmGamPoi", "MAST",
           "ReactomePA", "org.Dm.eg.db", "renv")

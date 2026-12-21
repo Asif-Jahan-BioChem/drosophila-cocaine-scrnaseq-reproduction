@@ -12,7 +12,7 @@ cfg <- list(
     max_features = 2500,
     mito_pattern = "^mt:",
     ribo_pattern = "^Rp[SL]",
-    max_percent_mt = NA   # TODO: decide from QC plots
+    max_percent_mt = 10   # our addition, from test-run QC
   ),
 
   norm = list(scale_factor = 1e4),
