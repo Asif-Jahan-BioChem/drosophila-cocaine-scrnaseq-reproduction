@@ -31,3 +31,9 @@ Asif Jahan ([@Asif-Jahan-BioChem](https://github.com/Asif-Jahan-BioChem))
 
 ## License
 MIT, see [LICENSE](LICENSE).
+
+## Running the enrichment step
+Script 08 needs ggplot2 >= 4.0, while the Seurat scripts (01-07) need
+ggplot2 3.5.2. Script 08 therefore uses a second library, `~/R/enrich-lib`
+(see Part E of `scripts/00_setup_environment.R`). Run 08 in a fresh R
+session without loading Seurat.

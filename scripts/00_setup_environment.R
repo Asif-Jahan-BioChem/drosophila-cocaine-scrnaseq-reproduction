@@ -27,3 +27,9 @@ install.packages("ggplot2", repos = sprintf(
 pkgs <- c("Seurat", "SeuratObject", "sctransform", "glmGamPoi", "MAST",
           "ReactomePA", "org.Dm.eg.db", "renv")
 sapply(pkgs, requireNamespace, quietly = TRUE)
+
+## Part E: separate library for script 08 (needs ggplot2 >= 4.0)
+## Run this in a fresh R session where Seurat has NOT been loaded.
+dir.create("~/R/enrich-lib", recursive = TRUE, showWarnings = FALSE)
+install.packages("ggplot2", lib = path.expand("~/R/enrich-lib"),
+  repos = "https://packagemanager.posit.co/cran/__linux__/noble/latest")
