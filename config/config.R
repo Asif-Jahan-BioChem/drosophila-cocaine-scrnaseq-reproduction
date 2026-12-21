@@ -16,7 +16,7 @@ cfg <- list(
   ),
 
   norm = list(scale_factor = 1e4),
-  n_pcs = NA,             # TODO: choose from elbow plot
+  n_pcs = 30,             # chosen from test-run elbow plot
   cluster = list(resolution = 0.8),
 
   markers = list(min_pct = 0.25, logfc = 0.5, p_adj = 0.05),
