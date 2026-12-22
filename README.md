@@ -48,3 +48,31 @@ Differences from the paper: samples are not integrated; DE uses MAST on
 log-normalised RNA values rather than SCT residuals; a pseudobulk DESeq2
 check (script 06b) was added; fold-change cutoffs are in natural-log units
 as in the paper.
+
+## Results preview (test run: 3,000 cells per sample)
+These figures come from the downsampled run described above and are not
+comparable with the paper's numbers.
+
+**UMAP coloured by sample**
+
+![UMAP by sample](results/figures/03_umap_by_sample.png)
+
+**Clusters at resolution 0.8 (31 clusters)**
+
+![Clusters](results/figures/04_umap_clusters.png)
+
+**Known marker genes per cluster**
+
+![Marker dot plot](results/figures/05_dotplot_known.png)
+
+**Strong DEGs after cocaine (|ln FC| > 1), males and females**
+
+![Male heatmap](results/figures/09_heatmap_male.png)
+![Female heatmap](results/figures/09_heatmap_female.png)
+
+**DEGs per cluster, males vs females**
+
+![DEGs per cluster](results/figures/09_degs_per_cluster.png)
+
+Note: Female_Cocaine_2 has higher mitochondrial % and sequencing depth than
+the other female samples, so the female results should be treated with caution.
