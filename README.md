@@ -7,12 +7,12 @@ using Seurat on GEO dataset GSE152495 (8 libraries: sex x treatment x 2 replicat
 Course project: BMP 03.
 
 ## Status
-- [ ] 01 Load data and QC
-- [ ] 02 Normalisation, PCA, UMAP, clustering
-- [ ] 03 Markers and cluster annotation
-- [ ] 04 Differential expression
-- [ ] 05 Sexual dimorphism comparison
-- [ ] 06 Pathway enrichment
+- [x] 01 Load data and QC
+- [x] 02 Normalisation, PCA, UMAP, clustering
+- [x] 03 Markers and cluster annotation
+- [x] 04 Differential expression
+- [x] 05 Sexual dimorphism comparison
+- [x] 06 Pathway enrichment
 
 ## Paper vs. this reproduction
 | Metric | Paper | This repo |
@@ -37,3 +37,14 @@ Script 08 needs ggplot2 >= 4.0, while the Seurat scripts (01-07) need
 ggplot2 3.5.2. Script 08 therefore uses a second library, `~/R/enrich-lib`
 (see Part E of `scripts/00_setup_environment.R`). Run 08 in a fresh R
 session without loading Seurat.
+
+## Notes on this version
+The pipeline (scripts 01-09) was run end to end on a subset of 3,000 cells
+per sample because of limited laptop memory (7.6 GB RAM). Results from this
+subset are not directly comparable with the paper's numbers, so the table
+above is still to be filled in from a full-data run.
+
+Differences from the paper: samples are not integrated; DE uses MAST on
+log-normalised RNA values rather than SCT residuals; a pseudobulk DESeq2
+check (script 06b) was added; fold-change cutoffs are in natural-log units
+as in the paper.
