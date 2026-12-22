@@ -15,7 +15,8 @@ head(VariableFeatures(obj), 10)
 
 ## Part C: SCTransform, sample by sample
 obj[["RNA"]] <- split(obj[["RNA"]], f = obj$sample)
-obj <- SCTransform(obj, conserve.memory = TRUE, verbose = TRUE)
+obj <- SCTransform(obj, vars.to.regress = "percent.mt",
+                   conserve.memory = TRUE, verbose = TRUE)
 gc()
 
 ## Part D: check and save

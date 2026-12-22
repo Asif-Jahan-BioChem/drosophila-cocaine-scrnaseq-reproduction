@@ -19,8 +19,8 @@ cfg <- list(
   n_pcs = 30,             # chosen from test-run elbow plot
   cluster = list(resolution = 0.8),
 
-  markers = list(min_pct = 0.25, logfc = 0.5, p_adj = 0.05),
-  de = list(test = "MAST", logfc_strong = 1.0, logfc_venn = 0.5, p_adj = 0.05),
+  markers = list(min_pct = 0.25, logfc = 0.5 / log(2), p_adj = 0.05),
+  de = list(test = "MAST", logfc_strong = 1.0 / log(2), logfc_venn = 0.5 / log(2), p_adj = 0.05),
 
   # NA = all cells; e.g. 3000 per sample for test runs on this laptop
   downsample_per_sample = NA
